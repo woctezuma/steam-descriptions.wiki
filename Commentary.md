@@ -28,7 +28,22 @@
 
 - sentence_baseline.py
 
-TODO
+TODO: adapt code to show top 100
+
+- [ ] chosen_model_no = 9 # between 0 and 9 included, with 9 for Word2Vec
+- [ ] use_spacy = True # only relevant if model is Word2Vec
+- [ ] use_soft_cosine_similarity = True # only relevant if model is NOT Word2Vec
+- [ ] parameters of Dictionary: dct.filter_extremes()
+    - no_below=5
+    - no_above=0.5
+- [ ] whether to normalize vectors:
+    - tfidf_model = TfidfModel(corpus, id2word=dct, normalize=False)
+    - wv.init_sims(replace=True) for Word2Vec without spaCy
+- [ ] num_topics for:
+    - lsi
+    - rp
+    - lda
+
 
 - word_mover_similarity.py
 
