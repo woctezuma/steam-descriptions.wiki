@@ -28,8 +28,6 @@
 
 - sentence_baseline.py
 
-TODO: adapt code to show top 100
-
 - [ ] chosen_model_no = 9 # between 0 and 9 included, with 9 for Word2Vec
 - [ ] use_spacy = True # only relevant if model is Word2Vec (chosen_model_no=9)
 - [ ] use_soft_cosine_similarity = True # only relevant if model is NOT Word2Vec
