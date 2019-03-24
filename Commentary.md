@@ -31,19 +31,18 @@
 TODO: adapt code to show top 100
 
 - [ ] chosen_model_no = 9 # between 0 and 9 included, with 9 for Word2Vec
-- [ ] use_spacy = True # only relevant if model is Word2Vec
+- [ ] use_spacy = True # only relevant if model is Word2Vec (chosen_model_no=9)
 - [ ] use_soft_cosine_similarity = True # only relevant if model is NOT Word2Vec
+- [ ] num_topics for:
+    - lsi (chosen_model_no=1,2)
+    - rp (chosen_model_no=3,4)
+    - lda (chosen_model_no=5,6)
 - [ ] parameters of Dictionary: dct.filter_extremes()
     - no_below=5
     - no_above=0.5
 - [ ] whether to normalize vectors:
-    - tfidf_model = TfidfModel(corpus, id2word=dct, normalize=False)
-    - wv.init_sims(replace=True) for Word2Vec without spaCy
-- [ ] num_topics for:
-    - lsi
-    - rp
-    - lda
-
+    - tfidf_model = TfidfModel(corpus, id2word=dct, normalize=False) for tf-idf models (chosen_model_no=0,2,4,6,8)
+    - wv.init_sims(replace=True) for Word2Vec (chosen_model_no=9) without spaCy
 
 - word_mover_similarity.py
 
