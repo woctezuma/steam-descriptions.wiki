@@ -106,7 +106,7 @@ Horror:
 
 -   [Corpus as Bag-of-Words (BoW)](baseline_0)
 
-Straightforward matches of words:
+### Straightforward matching of words
 
 Battle Royale:
 ![Last Man Standing](img/sIELIBc.jpg)
@@ -145,7 +145,7 @@ Icarus:
 ---
 ![Basketball](img/Vlb9Wcj.jpg)
 
-Good at detection sequels:
+### Good at detecting sequels
 
 ![Amnesia](img/Cu2H7eU.png)
 ---
@@ -221,7 +221,20 @@ By the devs of Far Cry and Crysis:
 ![Fallout Shelter](img/3g0NnwL.png)
 
 -   [Corpus as BoW with unit vectors](baseline_0_normalize_vectors)
+
+Matches obtained with or without normalization of feature vector are identical.
+
 -   [Corpus as BoW with soft cosine similarity](baseline_0_soft_cosine)
+
+Similar matches.
+
+### Interesting matches
+
+![Day of Defeat](img/zI3Xu1H.jpg)
+---
+![EuroTruck](img/waBlkpS.jpg)
+---
+![Evolve](img/vcf1zCT.jpg)
 
 ## Latent Semantic Indexing (LSI/LSA)
 
