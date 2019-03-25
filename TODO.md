@@ -1,5 +1,3 @@
-# Commentary
-
 - universal_sentence_encoder.py
 
 - [x] use_cosine_similarity = True
