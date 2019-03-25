@@ -2,92 +2,106 @@ An in-depth commentary is provided on the [Commentary](Commentary) page.
 
 Results can be accessed from the following links:
 
-## Google's Universal Sentence Encoder
+# Google's Universal Sentence Encoder
 
 -   [Cosine similarity](Universal Sentence Encoder with cosine similarity)
 -   [Minkowski distance](Universal Sentence Encoder with Minkowski distance)
 
-## Baselines
+# Baselines
 
-### Term Frequency * Inverse Document Frequency (Tf-Idf)
+## Term Frequency * Inverse Document Frequency (Tf-Idf)
 
 -   [Corpus as Bag-of-Words (BoW)](baseline_0)
 -   [Corpus as BoW with unit vectors](baseline_0_normalize_vectors)
 -   [Corpus as BoW with soft cosine similarity](baseline_0_soft_cosine)
 
-### Latent Semantic Indexing (LSI/LSA)
+## Latent Semantic Indexing (LSI/LSA)
 
 -   [Corpus as Bow with 100 topics](baseline_1)
 -   [Corpus as Bow with 200 topics](baseline_1_num_topics_200)
 -   [Corpus as BoW with 200 topics and with unit vectors](baseline_1_num_topics_200_normalize_vectors)
 -   [Corpus as Tf-Idf with 100 topics](baseline_2)
 
-### Random Projections (RP)
+## Random Projections (RP)
 
 -   [Corpus as Bag-of-Words](baseline_3)
 -   [Corpus as Tf-Idf](baseline_4)
 
-### Latent Dirichlet Allocation (LDA)
+## Latent Dirichlet Allocation (LDA)
 
 -   [Corpus as Bag-of-Words](baseline_5)
 -   [Corpus as Tf-Idf](baseline_6)
 
-### Hierarchical Dirichlet Process (HDP)
+## Hierarchical Dirichlet Process (HDP)
 
 -   [Corpus as Bag-of-Words](baseline_7)
 -   [Corpus as Tf-Idf](baseline_8)
 
-## Doc2Vec
+# Doc2Vec
 
-### AppIDs
+## AppIDs
 
 -   [With inference](doc2_vec_appIDs)
 -   [Without inference](doc2_vec_appIDs_without_inference)
 
-### AppIDs and categories
+## AppIDs and categories
 
 -   [With inference](doc2_vec_appIDs_categories)
 -   [Without inference](doc2_vec_appIDs_categories_without_inference)
 
-### AppIDs and genres
+## AppIDs and genres
 
 -   [With inference](doc2_vec_appIDs_genres)
 -   [Without inference](doc2_vec_appIDs_genres_without_inference)
 
-### AppIDs, categories and genres
+## AppIDs, categories and genres
 
 -   [With inference](doc2_vec_appIDs_categories_genres)
 -   [Without inference](doc2_vec_appIDs_categories_genres_without_inference)
 
-## Weighted average of word embeddings
+# Weighted average of word embeddings
 
-### GloVe
+## GloVe
+
+### Main results
 
 -   [Cosine similarity](sif_embedding_glove_cosine)
 -   [Minkowski distance](sif_embedding_glove_minkowski)
 
+### Removing sentence components
+
 -   [Cosine: remove 1 sentence component](sif_embedding_glove_cosine_sent_comp_1)
 -   [Cosine: remove 2 sentence components](sif_embedding_glove_cosine_sent_comp_2)
 -   [Cosine: remove 10 sentence components](sif_embedding_glove_cosine_sent_comp_10)
+
+### Removing word components
 
 -   [Substract mean from word vectors](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_0)
 -   [Remove 1 word component](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_1)
 -   [Remove 2 word components](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_2)
 -   [Remove 10 word components](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_10)
 
+### Tweaks
+
 -   [Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights)
 -   [Unit vectors](sif_embedding_glove_toggle_use_unit_vectors)
 -   [Non-weighted average](sif_embedding_glove_with_non_weighted_average)
 -   [Without counting words out of vocabulary](sif_embedding_glove_toggle_count_words_out_of_vocabulary)
 
-### Word2Vec
+## Word2Vec
+
+### Main results
 
 -   [Cosine similarity](sif_embedding_cosine_sent_comp_0)
 -   [Minkowski distance](sif_embedding_minkowski_sent_comp_0)
 
+### Cosine: removing sentence components
+
 -   [Cosine: remove 1 sentence component](sif_embedding_cosine_sent_comp_1)
 -   [Cosine: remove 2 sentence components](sif_embedding_cosine_sent_comp_2)
 -   [Cosine: remove 10 sentence components](sif_embedding_cosine_sent_comp_10)
+
+### Minkowski: removing sentence components
 
 -   [Minkowski: remove 1 sentence component](sif_embedding_minkowski_sent_comp_1)
 -   [Minkowski: remove 2 sentence components](sif_embedding_minkowski_sent_comp_2)
