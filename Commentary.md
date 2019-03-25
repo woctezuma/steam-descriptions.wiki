@@ -92,7 +92,7 @@ Horror:
 ---
 ![Age of Empires II](img/mzAdJKu.png)
 ---
-[Call of Duty](img/zo4vxMx.jpg)
+![Call of Duty](img/zo4vxMx.jpg)
 ---
 ![Cities Skylines](img/gp8f97K.jpg)
 ---
