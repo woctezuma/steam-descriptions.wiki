@@ -4,8 +4,8 @@ Results can be accessed from the following links:
 
 # Google's Universal Sentence Encoder
 
--   [Cosine similarity](Universal Sentence Encoder with cosine similarity)
--   [Minkowski distance](Universal Sentence Encoder with Minkowski distance)
+-   [Cosine similarity](Universal_Sentence_Encoder_with_cosine_similarity)
+-   [Minkowski distance](Universal_Sentence_Encoder_with_Minkowski_distance)
 
 # Baselines
 
