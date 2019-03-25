@@ -105,6 +105,121 @@ Horror:
 ## Term Frequency * Inverse Document Frequency (Tf-Idf)
 
 -   [Corpus as Bag-of-Words (BoW)](baseline_0)
+
+Straightforward matches of words:
+
+Battle Royale:
+![Last Man Standing](https://i.imgur.com/sIELIBc.jpg)
+---
+Mountain climbing:
+![Celeste](https://i.imgur.com/DMgcMvu.jpg)
+---
+Cards:
+![Elder Scrolls Legends](https://i.imgur.com/URrl3Tx.jpg)
+---
+![Witcher](https://i.imgur.com/fH7gjaS.png)
+---
+![Neverwinter](https://i.imgur.com/zztvDnF.png)
+---
+![Chivalry](https://i.imgur.com/UkoDt3a.jpg)
+---
+![CS](https://i.imgur.com/7ZwcLTL.png)
+---
+![Deer Hunter](https://i.imgur.com/kCARYiY.jpg)
+---
+Vegas:
+![Vegas](https://i.imgur.com/nc1LoER.jpg)
+---
+Rockets:
+![Rocket League](https://i.imgur.com/XW4wk7P.jpg)
+---
+Monster Hunter (literally):
+![Monster Hunter World](https://i.imgur.com/3587NOu.jpg)
+---
+Icarus:
+![Guns of Icarus](https://i.imgur.com/iteEWwD.jpg)
+---
+![EuroTruck](https://i.imgur.com/NMcedvQ.jpg)
+---
+![Wallpaper Engine](https://i.imgur.com/KuYBvHv.jpg)
+---
+![Basketball](https://i.imgur.com/Vlb9Wcj.jpg)
+
+Good at detection sequels:
+
+![Amnesia](https://i.imgur.com/Cu2H7eU.png)
+---
+![Hitman 2](https://i.imgur.com/O1nOfhy.png)
+---
+![Payday 2](https://i.imgur.com/MJdBvOh.png)
+---
+![TF](https://i.imgur.com/rcdOPvc.png)
+---
+![TF2](https://i.imgur.com/9OcOnGU.png)
+---
+![L4D](https://i.imgur.com/yechexg.png)
+---
+![L4D2](https://i.imgur.com/1veLucO.png)
+---
+![HL2 lost coast](https://i.imgur.com/rEFtUze.png)
+---
+![HL2 deathmatch](https://i.imgur.com/omrR4k9.png)
+---
+![CS source](https://i.imgur.com/5Z9oX3J.png)
+---
+![Portal](https://i.imgur.com/BSx4Hsh.png)
+---
+![Portal 2](https://i.imgur.com/388wCCK.jpg)
+---
+![CS condition zero](https://i.imgur.com/ptcYuN8.png)
+---
+![GTA 4](https://i.imgur.com/HjnZTqB.png)
+---
+![GTA 5](https://i.imgur.com/vY4TTQj.png)
+---
+![Skyrim](https://i.imgur.com/51WVo61.jpg)
+---
+![Civ 5](https://i.imgur.com/GrvdECG.jpg)
+---
+By the devs of Far Cry and Crysis:
+![Warface](https://i.imgur.com/qxLofxT.jpg)
+---
+![Borderlands 2](https://i.imgur.com/Dg0bros.png)
+---
+![Rainbow Six](https://i.imgur.com/4B70aGC.jpg)
+---
+![CS zombie](https://i.imgur.com/JfPbPEG.png)
+---
+![Do not starve together](https://i.imgur.com/FXhPIm5.png)
+---
+![Day of Defeat](https://i.imgur.com/3XjJ9FC.png)
+---
+![Abe](https://i.imgur.com/UTK7wI5.png)
+---
+![Half-Life](https://i.imgur.com/J7vEVaN.png)
+---
+![HL Force](https://i.imgur.com/eJ2xJIm.png)
+---
+![HL Blue](https://i.imgur.com/5qDdVbG.png)
+---
+![ARK](https://i.imgur.com/PTOFyAy.png)
+---
+![ARK Fittest](https://i.imgur.com/3Zkhvjj.jpg)
+---
+![Life is Strange](https://i.imgur.com/Nhg71uq.png)
+---
+![Tomb Raider](https://i.imgur.com/Za4nKlw.png)
+---
+![Age of Empires 2](https://i.imgur.com/ZVAws7W.png)
+---
+![Fallout 4](https://i.imgur.com/z7YCV4M.png)
+---
+![CoD](https://i.imgur.com/6qr1QkF.png)
+---
+![Bioshock](https://i.imgur.com/QWSi7MC.png)
+---
+![Fallout Shelter](https://i.imgur.com/3g0NnwL.png)
+
 -   [Corpus as BoW with unit vectors](baseline_0_normalize_vectors)
 -   [Corpus as BoW with soft cosine similarity](baseline_0_soft_cosine)
 
