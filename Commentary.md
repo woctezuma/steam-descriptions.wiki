@@ -149,7 +149,7 @@ Good at detection sequels:
 
 ![Amnesia](img/Cu2H7eU.png)
 ---
-![Hitman 2](img/O1nOfhy.png)
+![Hitman 2](img/NQOoJDz.png)
 ---
 ![Payday 2](img/MJdBvOh.png)
 ---
