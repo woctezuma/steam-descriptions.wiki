@@ -12,7 +12,7 @@ Matches obtained with cosine similarity and Minkowski distance are identical. Th
 ---
 ![Robocraft](https://i.imgur.com/12OnFz6.png)
 ---
-![TF2 gatling gun][https://i.imgur.com/KgIljHw.png]
+![TF2 gatling gun](https://i.imgur.com/KgIljHw.png)
 ---
 ![GTA 5](https://i.imgur.com/LmxBQYl.png)
 ---
@@ -41,7 +41,7 @@ Medieval fights:
 ![Chivalry](https://i.imgur.com/PR9A9E0.jpg)
 ---
 Basketball:
-[!Basketball](https://i.imgur.com/IKcUd3r.jpg)
+![Basketball](https://i.imgur.com/IKcUd3r.jpg)
 ---
 Horror:
 ![Outlast](https://i.imgur.com/c3DIhwV.png)
