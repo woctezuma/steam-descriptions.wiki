@@ -17,7 +17,7 @@
 
 - sentence_models.py
 
-- [x] No need for this script if we set alpha to a high value in sif_embedding_perso.py.
+- [x]  Skipped in favor of setting alpha to a high value in sif_embedding_perso.py.
 
 - doc2vec_model.py
 
@@ -28,19 +28,21 @@
 
 - sentence_baseline.py
 
-- [ ] chosen_model_no = 9 # between 0 and 9 included, with 9 for Word2Vec
-- [ ] use_spacy = True # only relevant if model is Word2Vec (chosen_model_no=9)
-- [ ] use_soft_cosine_similarity = True # only relevant if model is NOT Word2Vec
-- [ ] num_topics for:
-    - lsi (chosen_model_no=1,2)
-    - rp (chosen_model_no=3,4)
-    - lda (chosen_model_no=5,6)
-- [ ] parameters of Dictionary: dct.filter_extremes()
-    - no_below=5
-    - no_above=0.5
-- [ ] whether to normalize vectors:
-    - tfidf_model = TfidfModel(corpus, id2word=dct, normalize=False) for tf-idf models (chosen_model_no=0,2,4,6,8)
-    - wv.init_sims(replace=True) for Word2Vec (chosen_model_no=9) without spaCy
+- [x] chosen_model_no:
+    - [x] between 0 and 8 for Tf-Idf (0), LSI (1,2) , RP (3,4), LDA (5,6), HDP (7,8)
+    - [x] 9 for Word2Vec. Skipped in favor of sif_embedding_perso.py.
+- [x] use_spacy = True # only relevant if model is Word2Vec (chosen_model_no=9). Skipped in favor of sif_embedding_perso.py.
+- [x] use_soft_cosine_similarity = True # only relevant if model is NOT Word2Vec. Done for baseline n°0, skipped for others.
+- [x] num_topics for:
+    - [x] lsi (chosen_model_no=1,2). Done for baseline n°1.
+    - [x] rp (chosen_model_no=3,4). Skipped.
+    - [x] lda (chosen_model_no=5,6). Skipped.
+- [x] parameters of Dictionary: dct.filter_extremes(). Skipped.
+    - [x] no_below=5
+    - [x] no_above=0.5
+- [x] whether to normalize vectors:
+    - [x] tfidf_model = TfidfModel(corpus, id2word=dct, normalize=False) for tf-idf models (chosen_model_no=0,2,4,6,8). Done for baseline n°1.
+    - [x] wv.init_sims(replace=True) for Word2Vec (chosen_model_no=9) without spaCy. Skipped in favor of sif_embedding_perso.py.
 
 - word_mover_similarity.py
 
