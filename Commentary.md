@@ -4,101 +4,101 @@ Matches obtained with cosine similarity and Minkowski distance are identical. Th
 
 ## Interesting matches
 
-![Hunter](https://i.imgur.com/qGggcR5.jpg)
+![Hunter](img/qGggcR5.jpg)
 ---
-![Warthunder](https://i.imgur.com/0YyoM4U.jpg)
+![Warthunder](img/0YyoM4U.jpg)
 ---
-![Celeste](https://i.imgur.com/8mndXEb.png)
+![Celeste](img/8mndXEb.png)
 ---
-![Robocraft](https://i.imgur.com/12OnFz6.png)
+![Robocraft](img/12OnFz6.png)
 ---
-![TF2 gatling gun](https://i.imgur.com/KgIljHw.png)
+![TF2 gatling gun](img/KgIljHw.png)
 ---
-![GTA 5](https://i.imgur.com/LmxBQYl.png)
+![GTA 5](img/LmxBQYl.png)
 ---
-![Day of Defeat](https://i.imgur.com/8cFpvEw.jpg)
+![Day of Defeat](img/8cFpvEw.jpg)
 ---
-![Evolve](https://i.imgur.com/YpvRdGt.png)
+![Evolve](img/YpvRdGt.png)
 ---
-![Civ 5](https://i.imgur.com/X5ecBiM.jpg)
+![Civ 5](img/X5ecBiM.jpg)
 ---
 Physics:
-![HL 2](https://i.imgur.com/4c82fY4.jpg)
+![HL 2](img/4c82fY4.jpg)
 ---
 Zombie disease:
-![No more room in hell](https://i.imgur.com/cUlgYBU.jpg)
+![No more room in hell](img/cUlgYBU.jpg)
 ---
 Wasteland:
-![Borderlands 2](https://i.imgur.com/e0uBAUo.png)
+![Borderlands 2](img/e0uBAUo.png)
 ---
 Truck simulator:
-![EuroTruck](https://i.imgur.com/DXEQSRm.jpg)
+![EuroTruck](img/DXEQSRm.jpg)
 ---
 Dinosaurs:
-![ARK Fittest](https://i.imgur.com/wYIxYfN.jpg)
+![ARK Fittest](img/wYIxYfN.jpg)
 ---
 Medieval fights:
-![Chivalry](https://i.imgur.com/PR9A9E0.jpg)
+![Chivalry](img/PR9A9E0.jpg)
 ---
 Basketball:
-![Basketball](https://i.imgur.com/IKcUd3r.jpg)
+![Basketball](img/IKcUd3r.jpg)
 ---
 Horror:
-![Outlast](https://i.imgur.com/c3DIhwV.png)
+![Outlast](img/c3DIhwV.png)
 
 ## Close matches
 
-![Witcher 2](https://i.imgur.com/WlDBJ1u.jpg)
+![Witcher 2](img/WlDBJ1u.jpg)
 ---
-![Witcher 3](https://i.imgur.com/45LCnSs.png)
+![Witcher 3](img/45LCnSs.png)
 ---
-![L4D](https://i.imgur.com/VVPv06Z.png)
+![L4D](img/VVPv06Z.png)
 ---
-![L4D 2](https://i.imgur.com/3HhUnrX.png)
+![L4D 2](img/3HhUnrX.png)
 ---
-![Do not starve](https://i.imgur.com/i5cEPXS.jpg)
+![Do not starve](img/i5cEPXS.jpg)
 ---
-![Do not starve Together](https://i.imgur.com/oWiBdH1.jpg)
+![Do not starve Together](img/oWiBdH1.jpg)
 ---
-![Bioshock](https://i.imgur.com/Ax6n9Ac.png)
+![Bioshock](img/Ax6n9Ac.png)
 ---
-![Bioshock Infinite](https://i.imgur.com/rBoi2o2.png)
+![Bioshock Infinite](img/rBoi2o2.png)
 ---
-![Fallout New Vegas](https://i.imgur.com/PQma2w6.png)
+![Fallout New Vegas](img/PQma2w6.png)
 ---
-![Fallout 4](https://i.imgur.com/g9BnWtn.jpg)
+![Fallout 4](img/g9BnWtn.jpg)
 ---
-![HL deathmatch](https://i.imgur.com/SKzkgUr.png)
+![HL deathmatch](img/SKzkgUr.png)
 ---
-![HL2 episode 1](https://i.imgur.com/qJEPqdA.png)
+![HL2 episode 1](img/qJEPqdA.png)
 ---
-![HL2 lost coast](https://i.imgur.com/keRmU86.png)
+![HL2 lost coast](img/keRmU86.png)
 ---
-![HL Blue Shift](https://i.imgur.com/LYBHY0T.png)
+![HL Blue Shift](img/LYBHY0T.png)
 ---
-![CS](https://i.imgur.com/GmlnpMK.png)
+![CS](img/GmlnpMK.png)
 ---
-![Portal 2](https://i.imgur.com/aip8ZI9.jpg)
+![Portal 2](img/aip8ZI9.jpg)
 ---
-![Abe](https://i.imgur.com/DIyp9ab.jpg)
+![Abe](img/DIyp9ab.jpg)
 ---
-![Hitman 2](https://i.imgur.com/ur2NXTO.png)
+![Hitman 2](img/ur2NXTO.png)
 ---
-![Payday 2](https://i.imgur.com/3dycIcf.png)
+![Payday 2](img/3dycIcf.png)
 ---
-![Skyrim](https://i.imgur.com/Dy9WLWS.jpg)
+![Skyrim](img/Dy9WLWS.jpg)
 ---
-![Life is Strange](https://i.imgur.com/mXwOzgx.jpg)
+![Life is Strange](img/mXwOzgx.jpg)
 ---
-![Age of Empires II](https://i.imgur.com/mzAdJKu.png)
+![Age of Empires II](img/mzAdJKu.png)
 ---
-[Call of Duty](https://i.imgur.com/zo4vxMx.jpg)
+[Call of Duty](img/zo4vxMx.jpg)
 ---
-![Cities Skylines](https://i.imgur.com/gp8f97K.jpg)
+![Cities Skylines](img/gp8f97K.jpg)
 ---
-![GTA 4](https://i.imgur.com/qFosk7N.png)
+![GTA 4](img/qFosk7N.png)
 ---
-![Icarus](https://i.imgur.com/iic7xb1.png)
+![Icarus](img/iic7xb1.png)
 
 # Baselines
 
@@ -109,116 +109,116 @@ Horror:
 Straightforward matches of words:
 
 Battle Royale:
-![Last Man Standing](https://i.imgur.com/sIELIBc.jpg)
+![Last Man Standing](img/sIELIBc.jpg)
 ---
 Mountain climbing:
-![Celeste](https://i.imgur.com/DMgcMvu.jpg)
+![Celeste](img/DMgcMvu.jpg)
 ---
 Cards:
-![Elder Scrolls Legends](https://i.imgur.com/URrl3Tx.jpg)
+![Elder Scrolls Legends](img/URrl3Tx.jpg)
 ---
-![Witcher](https://i.imgur.com/fH7gjaS.png)
+![Witcher](img/fH7gjaS.png)
 ---
-![Neverwinter](https://i.imgur.com/zztvDnF.png)
+![Neverwinter](img/zztvDnF.png)
 ---
-![Chivalry](https://i.imgur.com/UkoDt3a.jpg)
+![Chivalry](img/UkoDt3a.jpg)
 ---
-![CS](https://i.imgur.com/7ZwcLTL.png)
+![CS](img/7ZwcLTL.png)
 ---
-![Deer Hunter](https://i.imgur.com/kCARYiY.jpg)
+![Deer Hunter](img/kCARYiY.jpg)
 ---
 Vegas:
-![Vegas](https://i.imgur.com/nc1LoER.jpg)
+![Vegas](img/nc1LoER.jpg)
 ---
 Rockets:
-![Rocket League](https://i.imgur.com/XW4wk7P.jpg)
+![Rocket League](img/XW4wk7P.jpg)
 ---
 Monster Hunter (literally):
-![Monster Hunter World](https://i.imgur.com/3587NOu.jpg)
+![Monster Hunter World](img/3587NOu.jpg)
 ---
 Icarus:
-![Guns of Icarus](https://i.imgur.com/iteEWwD.jpg)
+![Guns of Icarus](img/iteEWwD.jpg)
 ---
-![EuroTruck](https://i.imgur.com/NMcedvQ.jpg)
+![EuroTruck](img/NMcedvQ.jpg)
 ---
-![Wallpaper Engine](https://i.imgur.com/KuYBvHv.jpg)
+![Wallpaper Engine](img/KuYBvHv.jpg)
 ---
-![Basketball](https://i.imgur.com/Vlb9Wcj.jpg)
+![Basketball](img/Vlb9Wcj.jpg)
 
 Good at detection sequels:
 
-![Amnesia](https://i.imgur.com/Cu2H7eU.png)
+![Amnesia](img/Cu2H7eU.png)
 ---
-![Hitman 2](https://i.imgur.com/O1nOfhy.png)
+![Hitman 2](img/O1nOfhy.png)
 ---
-![Payday 2](https://i.imgur.com/MJdBvOh.png)
+![Payday 2](img/MJdBvOh.png)
 ---
-![TF](https://i.imgur.com/rcdOPvc.png)
+![TF](img/rcdOPvc.png)
 ---
-![TF2](https://i.imgur.com/9OcOnGU.png)
+![TF2](img/9OcOnGU.png)
 ---
-![L4D](https://i.imgur.com/yechexg.png)
+![L4D](img/yechexg.png)
 ---
-![L4D2](https://i.imgur.com/1veLucO.png)
+![L4D2](img/1veLucO.png)
 ---
-![HL2 lost coast](https://i.imgur.com/rEFtUze.png)
+![HL2 lost coast](img/rEFtUze.png)
 ---
-![HL2 deathmatch](https://i.imgur.com/omrR4k9.png)
+![HL2 deathmatch](img/omrR4k9.png)
 ---
-![CS source](https://i.imgur.com/5Z9oX3J.png)
+![CS source](img/5Z9oX3J.png)
 ---
-![Portal](https://i.imgur.com/BSx4Hsh.png)
+![Portal](img/BSx4Hsh.png)
 ---
-![Portal 2](https://i.imgur.com/388wCCK.jpg)
+![Portal 2](img/388wCCK.jpg)
 ---
-![CS condition zero](https://i.imgur.com/ptcYuN8.png)
+![CS condition zero](img/ptcYuN8.png)
 ---
-![GTA 4](https://i.imgur.com/HjnZTqB.png)
+![GTA 4](img/HjnZTqB.png)
 ---
-![GTA 5](https://i.imgur.com/vY4TTQj.png)
+![GTA 5](img/vY4TTQj.png)
 ---
-![Skyrim](https://i.imgur.com/51WVo61.jpg)
+![Skyrim](img/51WVo61.jpg)
 ---
-![Civ 5](https://i.imgur.com/GrvdECG.jpg)
+![Civ 5](img/GrvdECG.jpg)
 ---
 By the devs of Far Cry and Crysis:
-![Warface](https://i.imgur.com/qxLofxT.jpg)
+![Warface](img/qxLofxT.jpg)
 ---
-![Borderlands 2](https://i.imgur.com/Dg0bros.png)
+![Borderlands 2](img/Dg0bros.png)
 ---
-![Rainbow Six](https://i.imgur.com/4B70aGC.jpg)
+![Rainbow Six](img/4B70aGC.jpg)
 ---
-![CS zombie](https://i.imgur.com/JfPbPEG.png)
+![CS zombie](img/JfPbPEG.png)
 ---
-![Do not starve together](https://i.imgur.com/FXhPIm5.png)
+![Do not starve together](img/FXhPIm5.png)
 ---
-![Day of Defeat](https://i.imgur.com/3XjJ9FC.png)
+![Day of Defeat](img/3XjJ9FC.png)
 ---
-![Abe](https://i.imgur.com/UTK7wI5.png)
+![Abe](img/UTK7wI5.png)
 ---
-![Half-Life](https://i.imgur.com/J7vEVaN.png)
+![Half-Life](img/J7vEVaN.png)
 ---
-![HL Force](https://i.imgur.com/eJ2xJIm.png)
+![HL Force](img/eJ2xJIm.png)
 ---
-![HL Blue](https://i.imgur.com/5qDdVbG.png)
+![HL Blue](img/5qDdVbG.png)
 ---
-![ARK](https://i.imgur.com/PTOFyAy.png)
+![ARK](img/PTOFyAy.png)
 ---
-![ARK Fittest](https://i.imgur.com/3Zkhvjj.jpg)
+![ARK Fittest](img/3Zkhvjj.jpg)
 ---
-![Life is Strange](https://i.imgur.com/Nhg71uq.png)
+![Life is Strange](img/Nhg71uq.png)
 ---
-![Tomb Raider](https://i.imgur.com/Za4nKlw.png)
+![Tomb Raider](img/Za4nKlw.png)
 ---
-![Age of Empires 2](https://i.imgur.com/ZVAws7W.png)
+![Age of Empires 2](img/ZVAws7W.png)
 ---
-![Fallout 4](https://i.imgur.com/z7YCV4M.png)
+![Fallout 4](img/z7YCV4M.png)
 ---
-![CoD](https://i.imgur.com/6qr1QkF.png)
+![CoD](img/6qr1QkF.png)
 ---
-![Bioshock](https://i.imgur.com/QWSi7MC.png)
+![Bioshock](img/QWSi7MC.png)
 ---
-![Fallout Shelter](https://i.imgur.com/3g0NnwL.png)
+![Fallout Shelter](img/3g0NnwL.png)
 
 -   [Corpus as BoW with unit vectors](baseline_0_normalize_vectors)
 -   [Corpus as BoW with soft cosine similarity](baseline_0_soft_cosine)
