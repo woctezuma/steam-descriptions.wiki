@@ -385,7 +385,14 @@ War planes:
 ## Hierarchical Dirichlet Process (HDP)
 
 -   [Corpus as Bag-of-Words](baseline_7)
+
+Bugged.
+
+![Bug](https://i.imgur.com/iNs1hC9.jpg)
+
 -   [Corpus as Tf-Idf](baseline_8)
+
+Ditto.
 
 # Doc2Vec
 
