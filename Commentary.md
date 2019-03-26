@@ -239,19 +239,148 @@ Similar matches.
 ## Latent Semantic Indexing (LSI/LSA)
 
 -   [Corpus as Bow with 100 topics](baseline_1)
+
+Mostly unappealing matches: i) sequels are often not retrieved, ii) games from different genres are matched.
+
+![Dead by Daylight](https://i.imgur.com/SGor04i.png)
+---
+![Sekiro](https://i.imgur.com/9yCnnjz.png)
+
 -   [Corpus as Bow with 200 topics](baseline_1_num_topics_200)
+
+Ditto.
+
+![Life is Strange](https://i.imgur.com/EHyMbOn.jpg)
+---
+![Amnesia](https://i.imgur.com/K8wcNbg.jpg)
+
 -   [Corpus as BoW with 200 topics and with unit vectors](baseline_1_num_topics_200_normalize_vectors)
+
+Ditto.
+
+![Trove](https://i.imgur.com/axqllA5.png)
+
+### Wrong matches
+
+![Witcher 3 wrong](https://i.imgur.com/NCFNsGB.png)
+---
+![Witcher 2 wrong](https://i.imgur.com/MX2iCfn.png)
+
 -   [Corpus as Tf-Idf with 100 topics](baseline_2)
+
+Dragons
+![Skyrim](https://i.imgur.com/3iiRNkf.jpg)
+---
+Ark:
+![ARK Fittest](https://i.imgur.com/ea6VLAK.jpg)
+---
+Time mechanics:
+![Life is Strange](https://i.imgur.com/JDlM2CH.png)
+---
+![Tomb Raider](https://i.imgur.com/BXelmFO.png)
+---
+Knights:
+![Chivalry](https://i.imgur.com/rG3lDmU.jpg)
+---
+![Neverwinter](https://i.imgur.com/k8esUpD.jpg)
+---
+Deer hunter:
+![Hunter](https://i.imgur.com/XEelWxd.jpg)
+---
+Monster hunter:
+![Witcher](https://i.imgur.com/0sf96lA.png)
+---
+![Witcher 2](https://i.imgur.com/5hJuZtg.png)
+---
+![For Honor](https://i.imgur.com/33vQhbb.png)
+---
+![The Forest](https://i.imgur.com/5ih3ONN.png)
+---
+![Celeste](https://i.imgur.com/15HdACz.png)
+---
+![Sekiro](https://i.imgur.com/CwejX3y.jpg)
+---
+![Slay the Spire](https://i.imgur.com/7F6qsri.png)
+---
+Vault:
+![Fallout Shelter](https://i.imgur.com/lXftDD9.png)
 
 ## Random Projections (RP)
 
 -   [Corpus as Bag-of-Words](baseline_3)
+
+Mostly unappealing matches.
+
+![CS GO](https://i.imgur.com/BosC6zN.png)
+---
+![Portal 2](https://i.imgur.com/004LOzh.png)
+---
+![Tomb Raider](https://i.imgur.com/9zFs1Qx.jpg)
+
 -   [Corpus as Tf-Idf](baseline_4)
+
+Many unappealing matches. That being said, sequels are often correctly matched.
+
+![Portal 2](https://i.imgur.com/JZOQnqS.png)
+---
+![CS Condition Zero](https://i.imgur.com/wntvUgx.png)
+---
+![Skyrim](https://i.imgur.com/fRkcGTk.png)
+---
+![HL 2](https://i.imgur.com/tn5uwdt.png)
+---
+![HL 2 deathmatch](https://i.imgur.com/aVYM0Ju.png)
+---
+![Borderlands 2](https://i.imgur.com/uzdXOYs.png)
+---
+![Abe](https://i.imgur.com/D5yDdGY.png)
+---
+![Hitman](https://i.imgur.com/4jYPA8S.png)
+---
+![Payday 2](https://i.imgur.com/isNato1.png)
+---
+![Ark](https://i.imgur.com/0qg6HHA.png)
 
 ## Latent Dirichlet Allocation (LDA)
 
 -   [Corpus as Bag-of-Words](baseline_5)
+
+Mostly unappealing matches.
+
+![Portal](https://i.imgur.com/BOsWgyn.png)
+---
+![Sekiro](https://i.imgur.com/1whB2Su.png)
+---
+![Hitman 2](https://i.imgur.com/0F4cvas.png)
+---
+![EuroTruck](https://i.imgur.com/F5XWjSQ.png)
+---
+![Cities Skylines](https://i.imgur.com/InMF8QW.png)
+---
+![Hunter](https://i.imgur.com/B96ZlNY.jpg)
+---
+Mistake GTA 5 for a racing game:
+![GTA 5](https://i.imgur.com/cjYNQNQ.jpg)
+
 -   [Corpus as Tf-Idf](baseline_6)
+
+Mostly unappealing matches. However, there are many original games, which make the results interesting.
+
+![L4D2](https://i.imgur.com/WM2Yo7B.png)
+---
+Thieves:
+![Payday 2](https://i.imgur.com/wqBndZ5.png)
+---
+War planes:
+![War thunder](https://i.imgur.com/2VLLqr9.png)
+---
+![EuroTruck](https://i.imgur.com/dMMu14v.jpg)
+---
+![Hunter](https://i.imgur.com/x4awOxi.png)
+---
+![GTA 4](https://i.imgur.com/7bwdo8V.png)
+---
+![Artifact](https://i.imgur.com/Gb4Ko7l.jpg)
 
 ## Hierarchical Dirichlet Process (HDP)
 
