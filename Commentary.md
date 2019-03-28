@@ -759,32 +759,38 @@ Weird match:
 
 -   [Minkowski: remove 1 sentence component](sif_embedding_minkowski_sent_comp_1)
 
-TODO
+Similar matches.
 
-![]()
+Weird match:
+![CS GO](https://i.imgur.com/d50ltgT.png)
 ---
-![]()
+![Portal](https://i.imgur.com/vchlXuG.jpg)
 ---
-![]()
+![Hitman 2](https://i.imgur.com/jgXtSmf.png)
 ---
-![]()
+RPG?
+![Neverwinter](https://i.imgur.com/TvCaTys.png)
 
 -   [Minkowski: remove 2 sentence components](sif_embedding_minkowski_sent_comp_2)
 
-![]()
+Weirder matches.
+
+![Portal](https://i.imgur.com/lPSBuyD.jpg)
 ---
-![]()
+![HL](https://i.imgur.com/MkSjUra.jpg)
 ---
-![]()
+![L4D](https://i.imgur.com/29Q7vxx.png)
 ---
-![]()
+![Tomb Raider](https://i.imgur.com/SCZ8bRC.png)
+---
+Dragons?
+![Witcher 2](https://i.imgur.com/EoO1pYA.png)
 
 -   [Minkowski: remove 10 sentence components](sif_embedding_minkowski_sent_comp_10)
 
-![]()
+Unconvincing matches.
+
+![Basketball](https://i.imgur.com/XGXpvRN.jpg)
 ---
-![]()
----
-![]()
----
-![]()
+Weird match:
+![GTA 4](https://i.imgur.com/3X5wu59.jpg)
