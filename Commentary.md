@@ -242,68 +242,68 @@ Similar matches.
 
 Mostly unappealing matches: i) sequels are often not retrieved, ii) games from different genres are matched.
 
-![Dead by Daylight](https://i.imgur.com/SGor04i.png)
+![Dead by Daylight](img/SGor04i.png)
 ---
-![Sekiro](https://i.imgur.com/9yCnnjz.png)
+![Sekiro](img/9yCnnjz.png)
 
 -   [Corpus as Bow with 200 topics](baseline_1_num_topics_200)
 
 Ditto.
 
-![Life is Strange](https://i.imgur.com/EHyMbOn.jpg)
+![Life is Strange](img/EHyMbOn.jpg)
 ---
-![Amnesia](https://i.imgur.com/K8wcNbg.jpg)
+![Amnesia](img/K8wcNbg.jpg)
 
 -   [Corpus as BoW with 200 topics and with unit vectors](baseline_1_num_topics_200_normalize_vectors)
 
 Ditto.
 
-![Trove](https://i.imgur.com/axqllA5.png)
+![Trove](img/axqllA5.png)
 
 ### Wrong matches
 
-![Witcher 3 wrong](https://i.imgur.com/NCFNsGB.png)
+![Witcher 3 wrong](img/NCFNsGB.png)
 ---
-![Witcher 2 wrong](https://i.imgur.com/MX2iCfn.png)
+![Witcher 2 wrong](img/MX2iCfn.png)
 
 -   [Corpus as Tf-Idf with 100 topics](baseline_2)
 
 Dragons
-![Skyrim](https://i.imgur.com/3iiRNkf.jpg)
+![Skyrim](img/3iiRNkf.jpg)
 ---
 Ark:
-![ARK Fittest](https://i.imgur.com/ea6VLAK.jpg)
+![ARK Fittest](img/ea6VLAK.jpg)
 ---
 Time mechanics:
-![Life is Strange](https://i.imgur.com/JDlM2CH.png)
+![Life is Strange](img/JDlM2CH.png)
 ---
-![Tomb Raider](https://i.imgur.com/BXelmFO.png)
+![Tomb Raider](img/BXelmFO.png)
 ---
 Knights:
-![Chivalry](https://i.imgur.com/rG3lDmU.jpg)
+![Chivalry](img/rG3lDmU.jpg)
 ---
-![Neverwinter](https://i.imgur.com/k8esUpD.jpg)
+![Neverwinter](img/k8esUpD.jpg)
 ---
 Deer hunter:
-![Hunter](https://i.imgur.com/XEelWxd.jpg)
+![Hunter](img/XEelWxd.jpg)
 ---
 Monster hunter:
-![Witcher](https://i.imgur.com/0sf96lA.png)
+![Witcher](img/0sf96lA.png)
 ---
-![Witcher 2](https://i.imgur.com/5hJuZtg.png)
+![Witcher 2](img/5hJuZtg.png)
 ---
-![For Honor](https://i.imgur.com/33vQhbb.png)
+![For Honor](img/33vQhbb.png)
 ---
-![The Forest](https://i.imgur.com/5ih3ONN.png)
+![The Forest](img/5ih3ONN.png)
 ---
-![Celeste](https://i.imgur.com/15HdACz.png)
+![Celeste](img/15HdACz.png)
 ---
-![Sekiro](https://i.imgur.com/CwejX3y.jpg)
+![Sekiro](img/CwejX3y.jpg)
 ---
-![Slay the Spire](https://i.imgur.com/7F6qsri.png)
+![Slay the Spire](img/7F6qsri.png)
 ---
 Vault:
-![Fallout Shelter](https://i.imgur.com/lXftDD9.png)
+![Fallout Shelter](img/lXftDD9.png)
 
 ## Random Projections (RP)
 
@@ -311,35 +311,35 @@ Vault:
 
 Mostly unappealing matches.
 
-![CS GO](https://i.imgur.com/BosC6zN.png)
+![CS GO](img/BosC6zN.png)
 ---
-![Portal 2](https://i.imgur.com/004LOzh.png)
+![Portal 2](img/004LOzh.png)
 ---
-![Tomb Raider](https://i.imgur.com/9zFs1Qx.jpg)
+![Tomb Raider](img/9zFs1Qx.jpg)
 
 -   [Corpus as Tf-Idf](baseline_4)
 
 Many unappealing matches. That being said, sequels are often correctly matched.
 
-![Portal 2](https://i.imgur.com/JZOQnqS.png)
+![Portal 2](img/JZOQnqS.png)
 ---
-![CS Condition Zero](https://i.imgur.com/wntvUgx.png)
+![CS Condition Zero](img/wntvUgx.png)
 ---
-![Skyrim](https://i.imgur.com/fRkcGTk.png)
+![Skyrim](img/fRkcGTk.png)
 ---
-![HL 2](https://i.imgur.com/tn5uwdt.png)
+![HL 2](img/tn5uwdt.png)
 ---
-![HL 2 deathmatch](https://i.imgur.com/aVYM0Ju.png)
+![HL 2 deathmatch](img/aVYM0Ju.png)
 ---
-![Borderlands 2](https://i.imgur.com/uzdXOYs.png)
+![Borderlands 2](img/uzdXOYs.png)
 ---
-![Abe](https://i.imgur.com/D5yDdGY.png)
+![Abe](img/D5yDdGY.png)
 ---
-![Hitman](https://i.imgur.com/4jYPA8S.png)
+![Hitman](img/4jYPA8S.png)
 ---
-![Payday 2](https://i.imgur.com/isNato1.png)
+![Payday 2](img/isNato1.png)
 ---
-![Ark](https://i.imgur.com/0qg6HHA.png)
+![Ark](img/0qg6HHA.png)
 
 ## Latent Dirichlet Allocation (LDA)
 
@@ -347,40 +347,40 @@ Many unappealing matches. That being said, sequels are often correctly matched.
 
 Mostly unappealing matches.
 
-![Portal](https://i.imgur.com/BOsWgyn.png)
+![Portal](img/BOsWgyn.png)
 ---
-![Sekiro](https://i.imgur.com/1whB2Su.png)
+![Sekiro](img/1whB2Su.png)
 ---
-![Hitman 2](https://i.imgur.com/0F4cvas.png)
+![Hitman 2](img/0F4cvas.png)
 ---
-![EuroTruck](https://i.imgur.com/F5XWjSQ.png)
+![EuroTruck](img/F5XWjSQ.png)
 ---
-![Cities Skylines](https://i.imgur.com/InMF8QW.png)
+![Cities Skylines](img/InMF8QW.png)
 ---
-![Hunter](https://i.imgur.com/B96ZlNY.jpg)
+![Hunter](img/B96ZlNY.jpg)
 ---
 Mistake GTA 5 for a racing game:
-![GTA 5](https://i.imgur.com/cjYNQNQ.jpg)
+![GTA 5](img/cjYNQNQ.jpg)
 
 -   [Corpus as Tf-Idf](baseline_6)
 
 Mostly unappealing matches. However, there are many original games, which make the results interesting.
 
-![L4D2](https://i.imgur.com/WM2Yo7B.png)
+![L4D2](img/WM2Yo7B.png)
 ---
 Thieves:
-![Payday 2](https://i.imgur.com/wqBndZ5.png)
+![Payday 2](img/wqBndZ5.png)
 ---
 War planes:
-![War thunder](https://i.imgur.com/2VLLqr9.png)
+![War thunder](img/2VLLqr9.png)
 ---
-![EuroTruck](https://i.imgur.com/dMMu14v.jpg)
+![EuroTruck](img/dMMu14v.jpg)
 ---
-![Hunter](https://i.imgur.com/x4awOxi.png)
+![Hunter](img/x4awOxi.png)
 ---
-![GTA 4](https://i.imgur.com/7bwdo8V.png)
+![GTA 4](img/7bwdo8V.png)
 ---
-![Artifact](https://i.imgur.com/Gb4Ko7l.jpg)
+![Artifact](img/Gb4Ko7l.jpg)
 
 ## Hierarchical Dirichlet Process (HDP)
 
@@ -388,7 +388,7 @@ War planes:
 
 Bugged.
 
-![Bug](https://i.imgur.com/iNs1hC9.jpg)
+![Bug](img/iNs1hC9.jpg)
 
 -   [Corpus as Tf-Idf](baseline_8)
 
@@ -400,33 +400,33 @@ Ditto.
 
 -   [With inference](doc2_vec_appIDs)
 
-![Portal 2](https://i.imgur.com/7fM3NK8.jpg)
+![Portal 2](img/7fM3NK8.jpg)
 ---
-![CS](https://i.imgur.com/0fU1C57.png)
+![CS](img/0fU1C57.png)
 ---
-![Payday 2](https://i.imgur.com/73i8r1O.png)
+![Payday 2](img/73i8r1O.png)
 ---
-![Skyrim](https://i.imgur.com/7c6WtJ1.png)
+![Skyrim](img/7c6WtJ1.png)
 ---
-![Civ 5](https://i.imgur.com/zzKXZHv.jpg)
+![Civ 5](img/zzKXZHv.jpg)
 ---
-![Monster Hunter](https://i.imgur.com/bNyBukz.jpg)
+![Monster Hunter](img/bNyBukz.jpg)
 ---
-![Abe](https://i.imgur.com/dweLRJR.png)
+![Abe](img/dweLRJR.png)
 ---
-![Hitman](https://i.imgur.com/Gfx8job.png)
+![Hitman](img/Gfx8job.png)
 ---
-![TF](https://i.imgur.com/VlSODjw.png)
+![TF](img/VlSODjw.png)
 ---
-![Life is Strange](https://i.imgur.com/vLxdRd8.jpg)
+![Life is Strange](img/vLxdRd8.jpg)
 ---
-![Chivalry](https://i.imgur.com/3hk3sTy.png)
+![Chivalry](img/3hk3sTy.png)
 ---
-![Hunter](https://i.imgur.com/q3EIsqj.jpg)
+![Hunter](img/q3EIsqj.jpg)
 ---
-![Slay the Spire](https://i.imgur.com/XzR07Kh.jpg)
+![Slay the Spire](img/XzR07Kh.jpg)
 ---
-![Last Man Standing](https://i.imgur.com/UIhAlzX.png)
+![Last Man Standing](img/UIhAlzX.png)
 
 -   [Without inference](doc2_vec_appIDs_without_inference)
 
@@ -440,21 +440,21 @@ Bugged.
 
 -   [Without inference](doc2_vec_appIDs_categories_without_inference)
 
-![L4D2](https://i.imgur.com/J9yoEl1.png)
+![L4D2](img/J9yoEl1.png)
 ---
-![Portal](https://i.imgur.com/Yq5pHmb.jpg)
+![Portal](img/Yq5pHmb.jpg)
 ---
-![Borderlands 2](https://i.imgur.com/h52MKcU.png)
+![Borderlands 2](img/h52MKcU.png)
 ---
-![Hitman 2](https://i.imgur.com/Pzv6M4M.jpg)
+![Hitman 2](img/Pzv6M4M.jpg)
 ---
-![EuroTruck](https://i.imgur.com/3SXnspl.jpg)
+![EuroTruck](img/3SXnspl.jpg)
 ---
-![Evolve](https://i.imgur.com/kwiXXlG.png)
+![Evolve](img/kwiXXlG.png)
 ---
-![Life is Strange](https://i.imgur.com/3FADmkr.jpg)
+![Life is Strange](img/3FADmkr.jpg)
 ---
-![Slay the Spire](https://i.imgur.com/iNDM6d8.jpg)
+![Slay the Spire](img/iNDM6d8.jpg)
 
 ## AppIDs and genres
 
@@ -462,43 +462,43 @@ Bugged.
 
 Bugged: there are a few recurrent weird matches, likely due to inference.
 
-![Portal 2](https://i.imgur.com/O2Bnx46.png)
+![Portal 2](img/O2Bnx46.png)
 ---
 Weird match:
-![HL Opposing Force](https://i.imgur.com/kqvlQkj.png)
+![HL Opposing Force](img/kqvlQkj.png)
 ---
-![Evolve](https://i.imgur.com/so0cpae.png)
+![Evolve](img/so0cpae.png)
 ---
-![L4D](https://i.imgur.com/MgzgGem.png)
+![L4D](img/MgzgGem.png)
 ---
-![Witcher 3](https://i.imgur.com/takPzOT.png)
+![Witcher 3](img/takPzOT.png)
 ---
-![Witcher 2](https://i.imgur.com/Bf8J12f.png)
+![Witcher 2](img/Bf8J12f.png)
 
 -   [Without inference](doc2_vec_appIDs_genres_without_inference)
 
 Less bugged, but there are still some weird matches.
 
-![Portal](https://i.imgur.com/IZvpfQr.png)
+![Portal](img/IZvpfQr.png)
 ---
-![HL2](https://i.imgur.com/6XzZyYA.png)
+![HL2](img/6XzZyYA.png)
 ---
-![Terraria](https://i.imgur.com/NPLfqLL.png)
+![Terraria](img/NPLfqLL.png)
 ---
-![Clicker Heroes](https://i.imgur.com/rh4a2QF.png)
+![Clicker Heroes](img/rh4a2QF.png)
 ---
-![Life is Strange](https://i.imgur.com/ztf8JHc.jpg)
+![Life is Strange](img/ztf8JHc.jpg)
 ---
-![Tomb Raider](https://i.imgur.com/8cr20w2.png)
+![Tomb Raider](img/8cr20w2.png)
 ---
-![Chivalry](https://i.imgur.com/RL3KbRi.png)
+![Chivalry](img/RL3KbRi.png)
 ---
 Weird match:
-![Witcher 3](https://i.imgur.com/SLKJobt.png)
+![Witcher 3](img/SLKJobt.png)
 ---
-![Fallout Shelter](https://i.imgur.com/KF99eJ6.png)
+![Fallout Shelter](img/KF99eJ6.png)
 ---
-![Saints Row](https://i.imgur.com/98vS6fZ.png)
+![Saints Row](img/98vS6fZ.png)
 
 ## AppIDs, categories and genres
 
@@ -507,15 +507,15 @@ Weird match:
 Bugged.
 
 For instance:
-![TF](https://i.imgur.com/XbYGxjH.png)
+![TF](img/XbYGxjH.png)
 
 -   [Without inference](doc2_vec_appIDs_categories_genres_without_inference)
 
 Weird matches.
 
-![Life is Strange](https://i.imgur.com/qkfm0BY.jpg)
+![Life is Strange](img/qkfm0BY.jpg)
 ---
-![Artifact](https://i.imgur.com/uDX4OSP.jpg)
+![Artifact](img/uDX4OSP.jpg)
 
 # Weighted average of word embeddings
 
@@ -525,60 +525,60 @@ Weird matches.
 
 -   [Cosine similarity](sif_embedding_glove_cosine)
 
-![L4D](https://i.imgur.com/SgzXqYU.png)
+![L4D](img/SgzXqYU.png)
 ---
-![L4D2](https://i.imgur.com/6ByIDy1.png)
+![L4D2](img/6ByIDy1.png)
 ---
-![HL2 lost coast](https://i.imgur.com/8lWm5VL.png)
+![HL2 lost coast](img/8lWm5VL.png)
 ---
-![Payday 2](https://i.imgur.com/raaFC3X.png)
+![Payday 2](img/raaFC3X.png)
 ---
-![Robocraft](https://i.imgur.com/MxWvcI2.png)
+![Robocraft](img/MxWvcI2.png)
 ---
-![GTA V](https://i.imgur.com/VyOuZra.png)
+![GTA V](img/VyOuZra.png)
 ---
-![Skyrim](https://i.imgur.com/zIf8g8a.jpg)
+![Skyrim](img/zIf8g8a.jpg)
 ---
-![Civ 5](https://i.imgur.com/Um1hzep.png)
+![Civ 5](img/Um1hzep.png)
 ---
-![Monster Hunter](https://i.imgur.com/BEG7FqJ.jpg)
+![Monster Hunter](img/BEG7FqJ.jpg)
 ---
-![Do not starve together](https://i.imgur.com/8b1xqPj.png)
+![Do not starve together](img/8b1xqPj.png)
 ---
-![Day of Defeat](https://i.imgur.com/mLxWraR.jpg)
+![Day of Defeat](img/mLxWraR.jpg)
 ---
-![Abe](https://i.imgur.com/pZf8rbB.png)
+![Abe](img/pZf8rbB.png)
 ---
-![Hitman 2](https://i.imgur.com/3OryzWS.png)
+![Hitman 2](img/3OryzWS.png)
 ---
-![Ark](https://i.imgur.com/HcZS6BA.png)
+![Ark](img/HcZS6BA.png)
 ---
-![Ark Fittest](https://i.imgur.com/y1fWbW9.png)
+![Ark Fittest](img/y1fWbW9.png)
 ---
-![Tomb Raider](https://i.imgur.com/4XXxT3p.png)
+![Tomb Raider](img/4XXxT3p.png)
 ---
-![Neverwinter](https://i.imgur.com/Zu7bgNN.png)
+![Neverwinter](img/Zu7bgNN.png)
 ---
-![Age of Empires 2](https://i.imgur.com/DBYEO08.jpg)
+![Age of Empires 2](img/DBYEO08.jpg)
 ---
-![Fallout 4](https://i.imgur.com/Gzvhksy.png)
+![Fallout 4](img/Gzvhksy.png)
 ---
-![Witcher 2](https://i.imgur.com/zMIJOm4.png)
+![Witcher 2](img/zMIJOm4.png)
 ---
-![GTA 4](https://i.imgur.com/eT6udpt.png)
+![GTA 4](img/eT6udpt.png)
 ---
-![Saints Row](https://i.imgur.com/GLBgnA8.jpg)
+![Saints Row](img/GLBgnA8.jpg)
 ---
-![Fallout Vegas](https://i.imgur.com/RQ5wFTw.png)
+![Fallout Vegas](img/RQ5wFTw.png)
 ---
-![Fallout Shelter](https://i.imgur.com/zdSx7Jm.png)
+![Fallout Shelter](img/zdSx7Jm.png)
 ---
-![Guns of Icarus](https://i.imgur.com/Uhh5eG2.png)
+![Guns of Icarus](img/Uhh5eG2.png)
 ---
-![Sekiro](https://i.imgur.com/HgeQLUn.jpg)
+![Sekiro](img/HgeQLUn.jpg)
 ---
 Weird match:
-![Celeste](https://i.imgur.com/OZpiLlj.png)
+![Celeste](img/OZpiLlj.png)
 
 -   [Minkowski distance](sif_embedding_glove_minkowski)
 
@@ -588,65 +588,65 @@ Very similar results.
 
 -   [Cosine: remove 1 sentence component](sif_embedding_glove_cosine_sent_comp_1)
 
-![CS](https://i.imgur.com/9Ad2Xga.png)
+![CS](img/9Ad2Xga.png)
 ---
-![Portal 2](https://i.imgur.com/344Lf26.jpg)
+![Portal 2](img/344Lf26.jpg)
 ---
-![GTA 5](https://i.imgur.com/ehdsms5.jpg)
+![GTA 5](img/ehdsms5.jpg)
 ---
-![Skyrim](https://i.imgur.com/2r4qprP.png)
+![Skyrim](img/2r4qprP.png)
 ---
-![Civ 5](https://i.imgur.com/FTrzU9n.png)
+![Civ 5](img/FTrzU9n.png)
 ---
-![Borderlands](https://i.imgur.com/atCgZYR.png)
+![Borderlands](img/atCgZYR.png)
 ---
-![Saints Row](https://i.imgur.com/KcCSbuI.png)
+![Saints Row](img/KcCSbuI.png)
 
 -   [Cosine: remove 2 sentence components](sif_embedding_glove_cosine_sent_comp_2)
 
 Slightly better matches of sequels (?).
 
-![TF2](https://i.imgur.com/ZwXfnXK.png)
+![TF2](img/ZwXfnXK.png)
 ---
-![GTA 5](https://i.imgur.com/dQ9AuTi.jpg)
+![GTA 5](img/dQ9AuTi.jpg)
 ---
-![Life is Strange](https://i.imgur.com/rcCOiUi.png)
+![Life is Strange](img/rcCOiUi.png)
 ---
-![Amnesia](https://i.imgur.com/CJc72LP.png)
+![Amnesia](img/CJc72LP.png)
 ---
-![Saints Row](https://i.imgur.com/8WB0ms4.png)
+![Saints Row](img/8WB0ms4.png)
 
 -   [Cosine: remove 10 sentence components](sif_embedding_glove_cosine_sent_comp_10)
 
 Slightly better matches of games set in the same universe.
 
-![TF2](https://i.imgur.com/OUu71QN.png)
+![TF2](img/OUu71QN.png)
 ---
-![HL2 lost coast](https://i.imgur.com/O0um1aF.png)
+![HL2 lost coast](img/O0um1aF.png)
 ---
-![CS Source](https://i.imgur.com/uqvprEb.png)
+![CS Source](img/uqvprEb.png)
 ---
-![CS](https://i.imgur.com/h3L7cTH.png)
+![CS](img/h3L7cTH.png)
 ---
-![Portal 2](https://i.imgur.com/qNFIjG8.png)
+![Portal 2](img/qNFIjG8.png)
 ---
-![Portal](https://i.imgur.com/rQGekOd.jpg)
+![Portal](img/rQGekOd.jpg)
 ---
-![GTA 5](https://i.imgur.com/X6VCg7q.jpg)
+![GTA 5](img/X6VCg7q.jpg)
 ---
-![Skyrim](https://i.imgur.com/XBUcWCR.jpg)
+![Skyrim](img/XBUcWCR.jpg)
 ---
-![HL2](https://i.imgur.com/OCfrhGl.png)
+![HL2](img/OCfrhGl.png)
 ---
-![Ricochet](https://i.imgur.com/rZsCafc.png)
+![Ricochet](img/rZsCafc.png)
 ---
-![Rust](https://i.imgur.com/H2Qhs3r.jpg)
+![Rust](img/H2Qhs3r.jpg)
 ---
-![Witcher 3](https://i.imgur.com/VtIBrKf.png)
+![Witcher 3](img/VtIBrKf.png)
 ---
-![Amnesia](https://i.imgur.com/eEaXgPS.png)
+![Amnesia](img/eEaXgPS.png)
 ---
-![Bioshock](https://i.imgur.com/D7peLxl.png)
+![Bioshock](img/D7peLxl.png)
 
 ### Removing word components
 
@@ -664,13 +664,13 @@ Slightly different, albeit unconvincing, results.
 
 -   [Remove 10 word components](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_10)
 
-![Payday 2](https://i.imgur.com/AlqF8IL.png)
+![Payday 2](img/AlqF8IL.png)
 ---
-![Portal 2](https://i.imgur.com/mjwFivw.png)
+![Portal 2](img/mjwFivw.png)
 ---
-![HL2](https://i.imgur.com/8AIZo4B.png)
+![HL2](img/8AIZo4B.png)
 ---
-![Killing Floor](https://i.imgur.com/eEPa0PM.jpg)
+![Killing Floor](img/eEPa0PM.jpg)
 
 ### Tweaks
 
@@ -678,11 +678,11 @@ Slightly different, albeit unconvincing, results.
 
 Unconvincing results.
 
-![Age of Empires 2](https://i.imgur.com/ewF9lnG.jpg)
+![Age of Empires 2](img/ewF9lnG.jpg)
 ---
-![Fallout 4](https://i.imgur.com/SRZxmZQ.png)
+![Fallout 4](img/SRZxmZQ.png)
 ---
-![Celeste](https://i.imgur.com/G6qnwXJ.png)
+![Celeste](img/G6qnwXJ.png)
 
 -   [Unit vectors](sif_embedding_glove_toggle_use_unit_vectors)
 
@@ -692,13 +692,13 @@ Similar results.
 
 Similar resuts, but with a few Weirder matches.
 
-![LIMBO](https://i.imgur.com/K33a8lM.png)
+![LIMBO](img/K33a8lM.png)
 ---
-![Celeste](https://i.imgur.com/qzcHajh.jpg)
+![Celeste](img/qzcHajh.jpg)
 ---
-![Portal 2](https://i.imgur.com/4gVL3Ef.jpg)
+![Portal 2](img/4gVL3Ef.jpg)
 ---
-![Portal](https://i.imgur.com/h2BHTEU.png)
+![Portal](img/h2BHTEU.png)
 
 -   [Without counting words out of vocabulary](sif_embedding_glove_toggle_count_words_out_of_vocabulary)
 
@@ -712,29 +712,29 @@ Similar results.
 
 Unconvincing results.
 
-![Garry's mod](https://i.imgur.com/V4zXpB2.jpg)
+![Garry's mod](img/V4zXpB2.jpg)
 ---
-![Portal 2](https://i.imgur.com/VEEpnnF.png)
+![Portal 2](img/VEEpnnF.png)
 ---
-![Portal](https://i.imgur.com/O7ViZCH.png)
+![Portal](img/O7ViZCH.png)
 ---
-![Skyrim](https://i.imgur.com/A5Tuq9L.png)
+![Skyrim](img/A5Tuq9L.png)
 ---
-![Killing Floor](https://i.imgur.com/YynZmra.png)
+![Killing Floor](img/YynZmra.png)
 ---
-![Celeste](https://i.imgur.com/27tvk9u.png)
+![Celeste](img/27tvk9u.png)
 
 -   [Minkowski distance](sif_embedding_minkowski_sent_comp_0)
 
 Unconvincing results.
 
-![Portal](https://i.imgur.com/8EQ6cr6.jpg)
+![Portal](img/8EQ6cr6.jpg)
 ---
-![Smite](https://i.imgur.com/MFoflYR.png)
+![Smite](img/MFoflYR.png)
 ---
-![Tomb Raider](https://i.imgur.com/OWXMC2Z.png)
+![Tomb Raider](img/OWXMC2Z.png)
 ---
-![Slay the Spire](https://i.imgur.com/pOLPNSX.jpg)
+![Slay the Spire](img/pOLPNSX.jpg)
 
 ### Cosine: removing sentence components
 
@@ -748,12 +748,12 @@ Similar results.
 
 -   [Cosine: remove 10 sentence components](sif_embedding_cosine_sent_comp_10)
 
-![Hitman 2](https://i.imgur.com/gfvnW1G.jpg)
+![Hitman 2](img/gfvnW1G.jpg)
 ---
-![L4D](https://i.imgur.com/inGK9qs.png)
+![L4D](img/inGK9qs.png)
 ---
 Weird match:
-![Saints Row](https://i.imgur.com/VMcsuby.jpg)
+![Saints Row](img/VMcsuby.jpg)
 
 ### Minkowski: removing sentence components
 
@@ -762,35 +762,35 @@ Weird match:
 Similar matches.
 
 Weird match:
-![CS GO](https://i.imgur.com/d50ltgT.png)
+![CS GO](img/d50ltgT.png)
 ---
-![Portal](https://i.imgur.com/vchlXuG.jpg)
+![Portal](img/vchlXuG.jpg)
 ---
-![Hitman 2](https://i.imgur.com/jgXtSmf.png)
+![Hitman 2](img/jgXtSmf.png)
 ---
 RPG?
-![Neverwinter](https://i.imgur.com/TvCaTys.png)
+![Neverwinter](img/TvCaTys.png)
 
 -   [Minkowski: remove 2 sentence components](sif_embedding_minkowski_sent_comp_2)
 
 Weirder matches.
 
-![Portal](https://i.imgur.com/lPSBuyD.jpg)
+![Portal](img/lPSBuyD.jpg)
 ---
-![HL](https://i.imgur.com/MkSjUra.jpg)
+![HL](img/MkSjUra.jpg)
 ---
-![L4D](https://i.imgur.com/29Q7vxx.png)
+![L4D](img/29Q7vxx.png)
 ---
-![Tomb Raider](https://i.imgur.com/SCZ8bRC.png)
+![Tomb Raider](img/SCZ8bRC.png)
 ---
 Dragons?
-![Witcher 2](https://i.imgur.com/EoO1pYA.png)
+![Witcher 2](img/EoO1pYA.png)
 
 -   [Minkowski: remove 10 sentence components](sif_embedding_minkowski_sent_comp_10)
 
 Unconvincing matches.
 
-![Basketball](https://i.imgur.com/XGXpvRN.jpg)
+![Basketball](img/XGXpvRN.jpg)
 ---
 Weird match:
-![GTA 4](https://i.imgur.com/3X5wu59.jpg)
+![GTA 4](img/3X5wu59.jpg)
