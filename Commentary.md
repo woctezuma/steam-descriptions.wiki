@@ -370,7 +370,7 @@ Mistake GTA 5 for a racing game:
 
 -   [Corpus as Tf-Idf](baseline_6)
 
-Mostly unappealing matches. However, there are many original games, which make the results interesting.
+Mostly unappealing matches. However, there are many original games, which makes the results interesting.
 
 ![L4D2](img/WM2Yo7B.png)
 ---
