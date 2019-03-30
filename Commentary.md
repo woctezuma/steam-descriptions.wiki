@@ -4,6 +4,8 @@ Matches obtained with cosine similarity and Minkowski distance are identical. Th
 
 -   [Cosine similarity](Universal_Sentence_Encoder_with_cosine_similarity)
 
+Overall, good matches of games with similar genre, mechanics or story setting.
+
 ## Interesting matches
 
 ![Hunter](img/qGggcR5.jpg)
@@ -107,6 +109,8 @@ Horror:
 ## Term Frequency * Inverse Document Frequency (Tf-Idf)
 
 -   [Corpus as Bag-of-Words (BoW)](baseline_0)
+
+Overall, good matches of sequels, or games set in the same universe. However, matches games can belong to different genres.
 
 ### Straightforward matching of words
 
@@ -228,7 +232,7 @@ Matches obtained with or without normalization of feature vector are identical.
 
 -   [Corpus as BoW with soft cosine similarity](baseline_0_soft_cosine)
 
-Similar matches.
+Similar matches. However, very slow.
 
 ### Interesting matches
 
