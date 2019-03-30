@@ -2,6 +2,8 @@
 
 Matches obtained with cosine similarity and Minkowski distance are identical. The reason could be that Google's Universal Sentence Encoder likely normalizes its output.
 
+-   [Cosine similarity](Universal_Sentence_Encoder_with_cosine_similarity)
+
 ## Interesting matches
 
 ![Hunter](img/qGggcR5.jpg)
