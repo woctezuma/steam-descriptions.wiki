@@ -110,7 +110,7 @@ Horror:
 
 -   [Corpus as Bag-of-Words (BoW)](baseline_0)
 
-Overall, good matches of sequels, or games set in the same universe. However, matches games can belong to different genres.
+Overall, good matches of sequels, or games set in the same universe. However, matched games can belong to different genres.
 
 ### Straightforward matching of words
 
