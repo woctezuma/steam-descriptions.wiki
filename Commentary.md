@@ -680,7 +680,7 @@ Slightly different, albeit unconvincing, results.
 
 ### Tweaks
 
--   [Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights)
+-   [Replace Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights)
 
 Unconvincing results.
 

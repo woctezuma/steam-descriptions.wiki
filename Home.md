@@ -83,7 +83,7 @@ Results can be accessed from the following links:
 
 ### Tweaks
 
--   [Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights)
+-   [Replace Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights)
 -   [Unit vectors](sif_embedding_glove_toggle_use_unit_vectors)
 -   [Non-weighted average](sif_embedding_glove_with_non_weighted_average)
 -   [Without counting words out of vocabulary](sif_embedding_glove_toggle_count_words_out_of_vocabulary)
