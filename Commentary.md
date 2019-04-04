@@ -1,4 +1,4 @@
-A table with scores for each major experiment is available [here](steam_descriptions.md).
+A table with scores for each major experiment is available [here](steam_descriptions).
 
 # Google's Universal Sentence Encoder
 
