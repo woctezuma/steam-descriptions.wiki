@@ -1,5 +1,7 @@
 An in-depth commentary is provided on the [Commentary](Commentary) page.
 
+A CSV with scores for each major experiment is available [here](steam_descriptions.csv).
+
 Results can be accessed from the following links:
 
 # Google's Universal Sentence Encoder

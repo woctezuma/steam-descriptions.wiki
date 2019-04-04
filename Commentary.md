@@ -1,3 +1,5 @@
+A CSV with scores for each major experiment is available [here](steam_descriptions.csv).
+
 # Google's Universal Sentence Encoder
 
 Matches obtained with cosine similarity and Minkowski distance are identical. The reason could be that Google's Universal Sentence Encoder likely normalizes its output.
