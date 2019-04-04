@@ -1,7 +1,10 @@
 An in-depth commentary is provided on the [Commentary](Commentary) page.
+Overall, I would suggest to match store descriptions with:
 
-A table with scores for each major experiment is available [here](steam_descriptions).
-For each game series, the score is the number of games from this serie which are found among the top 10 most similar games (excluding the query). The higher score, the better retrieval.
+TODO
+
+A table with scores for each major experiment is [available](steam_descriptions).
+For each game series, the score is the number of games from this serie which are found among the top 10 most similar games (excluding the query). The higher the score, the better the retrieval.
 
 Results can be accessed from the following links:
 
