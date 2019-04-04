@@ -1,6 +1,3 @@
-A table with scores for each major experiment is available [here](steam_descriptions).
-For each game series, the score is the number of games from this serie which are found among the top 10 most similar games (excluding the query). The higher score, the better retrieval.
-
 # Google's Universal Sentence Encoder
 
 Matches obtained with cosine similarity and Minkowski distance are identical. The reason could be that Google's Universal Sentence Encoder likely normalizes its output.
