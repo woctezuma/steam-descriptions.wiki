@@ -28,27 +28,35 @@ Overall, good matches of games with similar genre, mechanics or story setting.
 ---
 ![Civ 5](img/X5ecBiM.jpg)
 ---
+
 Physics:
 ![HL 2](img/4c82fY4.jpg)
 ---
+
 Zombie disease:
 ![No more room in hell](img/cUlgYBU.jpg)
 ---
+
 Wasteland:
 ![Borderlands 2](img/e0uBAUo.png)
 ---
+
 Truck simulator:
 ![EuroTruck](img/DXEQSRm.jpg)
 ---
+
 Dinosaurs:
 ![ARK Fittest](img/wYIxYfN.jpg)
 ---
+
 Medieval fights:
 ![Chivalry](img/PR9A9E0.jpg)
 ---
+
 Basketball:
 ![Basketball](img/IKcUd3r.jpg)
 ---
+
 Horror:
 ![Outlast](img/c3DIhwV.png)
 
@@ -119,9 +127,11 @@ Overall, good matches of sequels, or games set in the same universe. However, ma
 Battle Royale:
 ![Last Man Standing](img/sIELIBc.jpg)
 ---
+
 Mountain climbing:
 ![Celeste](img/DMgcMvu.jpg)
 ---
+
 Cards:
 ![Elder Scrolls Legends](img/URrl3Tx.jpg)
 ---
@@ -135,15 +145,19 @@ Cards:
 ---
 ![Deer Hunter](img/kCARYiY.jpg)
 ---
+
 Vegas:
 ![Vegas](img/nc1LoER.jpg)
 ---
+
 Rockets:
 ![Rocket League](img/XW4wk7P.jpg)
 ---
+
 Monster Hunter (literally):
 ![Monster Hunter World](img/3587NOu.jpg)
 ---
+
 Icarus:
 ![Guns of Icarus](img/iteEWwD.jpg)
 ---
@@ -189,6 +203,7 @@ Icarus:
 ---
 ![Civ 5](img/GrvdECG.jpg)
 ---
+
 By the devs of Far Cry and Crysis:
 ![Warface](img/qxLofxT.jpg)
 ---
@@ -279,22 +294,27 @@ Ditto.
 Dragons
 ![Skyrim](img/3iiRNkf.jpg)
 ---
+
 Ark:
 ![ARK Fittest](img/ea6VLAK.jpg)
 ---
+
 Time mechanics:
 ![Life is Strange](img/JDlM2CH.png)
 ---
 ![Tomb Raider](img/BXelmFO.png)
 ---
+
 Knights:
 ![Chivalry](img/rG3lDmU.jpg)
 ---
 ![Neverwinter](img/k8esUpD.jpg)
 ---
+
 Deer hunter:
 ![Hunter](img/XEelWxd.jpg)
 ---
+
 Monster hunter:
 ![Witcher](img/0sf96lA.png)
 ---
@@ -310,6 +330,7 @@ Monster hunter:
 ---
 ![Slay the Spire](img/7F6qsri.png)
 ---
+
 Vault:
 ![Fallout Shelter](img/lXftDD9.png)
 
@@ -367,6 +388,7 @@ Mostly unappealing matches.
 ---
 ![Hunter](img/B96ZlNY.jpg)
 ---
+
 Mistake GTA 5 for a racing game:
 ![GTA 5](img/cjYNQNQ.jpg)
 
@@ -376,9 +398,11 @@ Mostly unappealing matches. However, there are many original games, which makes 
 
 ![L4D2](img/WM2Yo7B.png)
 ---
+
 Thieves:
 ![Payday 2](img/wqBndZ5.png)
 ---
+
 War planes:
 ![War thunder](img/2VLLqr9.png)
 ---
@@ -472,6 +496,7 @@ Bugged: there are a few recurrent weird matches, likely due to inference.
 
 ![Portal 2](img/O2Bnx46.png)
 ---
+
 Weird match:
 ![HL Opposing Force](img/kqvlQkj.png)
 ---
@@ -501,6 +526,7 @@ Less bugged, but there are still some weird matches.
 ---
 ![Chivalry](img/RL3KbRi.png)
 ---
+
 Weird match:
 ![Witcher 3](img/SLKJobt.png)
 ---
@@ -585,6 +611,7 @@ Weird matches.
 ---
 ![Sekiro](img/HgeQLUn.jpg)
 ---
+
 Weird match:
 ![Celeste](img/OZpiLlj.png)
 
@@ -701,9 +728,11 @@ Good results overall, similar to the results just above, with slight differences
 ---
 ![Neverwinter](img/ZHhJtQM.png)
 ---
+
 Physics:
 ![Half-Life 2](img/DMjMPzS.png)
 ---
+
 A few weird results:
 ![Rocket League](img/yi4re9Z.png)
 ---
@@ -789,6 +818,7 @@ Similar results.
 ---
 ![L4D](img/inGK9qs.png)
 ---
+
 Weird match:
 ![Saints Row](img/VMcsuby.jpg)
 
@@ -805,6 +835,7 @@ Weird match:
 ---
 ![Hitman 2](img/jgXtSmf.png)
 ---
+
 RPG?
 ![Neverwinter](img/TvCaTys.png)
 
@@ -820,6 +851,7 @@ Weirder matches.
 ---
 ![Tomb Raider](img/SCZ8bRC.png)
 ---
+
 Dragons?
 ![Witcher 2](img/EoO1pYA.png)
 
@@ -829,5 +861,6 @@ Unconvincing matches.
 
 ![Basketball](img/XGXpvRN.jpg)
 ---
+
 Weird match:
 ![GTA 4](img/3X5wu59.jpg)
