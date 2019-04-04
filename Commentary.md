@@ -683,11 +683,11 @@ Slightly better matches of games set in the same universe.
 
 -   [Cosine: remove 14 sentence components](sif_embedding_glove_cosine_sent_comp_14)
 
-TODO
+![Sekiro](img/lG5wDY5.jpg)
 
 -   [Cosine: remove 15 sentence components](sif_embedding_glove_cosine_sent_comp_15)
 
-TODO
+![Sekiro](img/vyuwP3e.jpg)
 
 ### Removing word components
 
