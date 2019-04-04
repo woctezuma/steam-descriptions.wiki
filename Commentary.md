@@ -682,11 +682,30 @@ Slightly different, albeit unconvincing, results.
 
 -   [Remove 10 sentence components and 10 word components](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_10_sent_comp_10)
 
-TODO
+Good results overall.
+
+![Sekiro](img/fuUtQ5Z.jpg)
+---
+A few weird results:
+![Celeste](img/a36DnFu.jpg)
 
 -   [Ditto, and replace Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights_toggle_preprocess_word_vectors_num_comp_10_sent_comp_10)
 
-TODO
+Good results overall, similar to the results just above, with slight differences here and there.
+
+![Sekiro](img/LNG7O4t.png)
+---
+![Civilization](img/QeFugLh.jpg)
+---
+![Neverwinter](img/ZHhJtQM.png)
+---
+Physics:
+![Half-Life 2](img/DMjMPzS.png)
+---
+A few weird results:
+![Rocket League](img/yi4re9Z.png)
+---
+![Celeste](img/4s9edXp.jpg)
 
 ### Tweaks
 
