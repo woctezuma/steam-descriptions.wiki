@@ -678,6 +678,16 @@ Slightly different, albeit unconvincing, results.
 ---
 ![Killing Floor](img/eEPa0PM.jpg)
 
+### Removing both sentence and word components
+
+-   [Remove 10 sentence components and 10 word components](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_10_sent_comp_10)
+
+TODO
+
+-   [Ditto, and replace Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights_toggle_preprocess_word_vectors_num_comp_10_sent_comp_10)
+
+TODO
+
 ### Tweaks
 
 -   [Replace Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights)

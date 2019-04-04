@@ -81,6 +81,11 @@ Results can be accessed from the following links:
 -   [Remove 2 word components](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_2)
 -   [Remove 10 word components](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_10)
 
+### Removing both sentence and word components
+
+-   [Remove 10 sentence components and 10 word components](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_10_sent_comp_10)
+-   [Ditto, and replace Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights_toggle_preprocess_word_vectors_num_comp_10_sent_comp_10)
+
 ### Tweaks
 
 -   [Replace Tf-Idf weights](sif_embedding_glove_toggle_use_idf_weights)
