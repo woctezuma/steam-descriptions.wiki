@@ -91,6 +91,8 @@ Results can be accessed from the following links:
 -   [Cosine: remove 1 sentence component](sif_embedding_glove_cosine_sent_comp_1)
 -   [Cosine: remove 2 sentence components](sif_embedding_glove_cosine_sent_comp_2)
 -   [Cosine: remove 10 sentence components](sif_embedding_glove_cosine_sent_comp_10)
+-   [Cosine: remove 14 sentence components](sif_embedding_glove_cosine_sent_comp_14)
+-   [Cosine: remove 15 sentence components](sif_embedding_glove_cosine_sent_comp_15)
 
 ### Removing word components
 

@@ -681,6 +681,14 @@ Slightly better matches of games set in the same universe.
 ---
 ![Bioshock](img/D7peLxl.png)
 
+-   [Cosine: remove 14 sentence components](sif_embedding_glove_cosine_sent_comp_14)
+
+TODO
+
+-   [Cosine: remove 15 sentence components](sif_embedding_glove_cosine_sent_comp_15)
+
+TODO
+
 ### Removing word components
 
 -   [Substract mean from word vectors](sif_embedding_glove_toggle_preprocess_word_vectors_num_comp_0)
