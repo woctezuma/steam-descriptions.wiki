@@ -1,6 +1,6 @@
 An in-depth commentary is provided on the [Commentary](Commentary) page.
 
-A CSV with scores for each major experiment is available [here](steam_descriptions.csv).
+A table with scores for each major experiment is available [here](steam_descriptions.md).
 
 Results can be accessed from the following links:
 
