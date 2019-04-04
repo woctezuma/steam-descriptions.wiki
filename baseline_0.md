@@ -1369,6 +1369,19 @@ Query appID: 646570 ([Slay the Spire](https://store.steampowered.com/app/646570)
 [<img alt="Happy Empire 2 – The Lost Relic" src="https://steamcdn-a.akamaihd.net/steam/apps/546940/header.jpg" width="150">](https://store.steampowered.com/app/546940)
 [<img alt="Cards of Knight" src="https://steamcdn-a.akamaihd.net/steam/apps/943440/header.jpg" width="150">](https://store.steampowered.com/app/943440)
 
+Query appID: 814380 ([Sekiro™: Shadows Die Twice](https://store.steampowered.com/app/814380))
+
+[<img alt="Sekiro™: Shadows Die Twice" src="https://steamcdn-a.akamaihd.net/steam/apps/814380/header.jpg" width="150">](https://store.steampowered.com/app/814380)
+[<img alt="Nightshade／百花百狼" src="https://steamcdn-a.akamaihd.net/steam/apps/512180/header.jpg" width="150">](https://store.steampowered.com/app/512180)
+[<img alt="Yatsumitsu Fists of Wrath" src="https://steamcdn-a.akamaihd.net/steam/apps/696930/header.jpg" width="150">](https://store.steampowered.com/app/696930)
+[<img alt="Sengoku Neet" src="https://steamcdn-a.akamaihd.net/steam/apps/959350/header.jpg" width="150">](https://store.steampowered.com/app/959350)
+[<img alt="Sword of the Samurai" src="https://steamcdn-a.akamaihd.net/steam/apps/327950/header.jpg" width="150">](https://store.steampowered.com/app/327950)
+[<img alt="FIVE: Champions of Canaan" src="https://steamcdn-a.akamaihd.net/steam/apps/492870/header.jpg" width="150">](https://store.steampowered.com/app/492870)
+[<img alt="Sengoku" src="https://steamcdn-a.akamaihd.net/steam/apps/73210/header.jpg" width="150">](https://store.steampowered.com/app/73210)
+[<img alt="Ninja Senki DX" src="https://steamcdn-a.akamaihd.net/steam/apps/405540/header.jpg" width="150">](https://store.steampowered.com/app/405540)
+[<img alt="Cladun Returns: This Is Sengoku! / クラシックダンジョン 戦国" src="https://steamcdn-a.akamaihd.net/steam/apps/506260/header.jpg" width="150">](https://store.steampowered.com/app/506260)
+[<img alt="Vampire: The Masquerade - Redemption" src="https://steamcdn-a.akamaihd.net/steam/apps/559680/header.jpg" width="150">](https://store.steampowered.com/app/559680)
+
 Query appID: 583950 ([Artifact](https://store.steampowered.com/app/583950))
 
 [<img alt="Artifact" src="https://steamcdn-a.akamaihd.net/steam/apps/583950/header.jpg" width="150">](https://store.steampowered.com/app/583950)
