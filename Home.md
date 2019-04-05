@@ -18,6 +18,10 @@ When using average of word embeddings as sentence embeddings:
 
 ![Influence of the removal of sentence components (the same fictional universe)](img/plot.png)
 
+Plot on a smaller range, and with a tweak to dismiss the retrieved game which is actually the query itself:
+
+![Influence of the removal of sentence components (the same fictional universe), on a smaller range](img/plot_small_range.png)
+
 Similar plots with alternative retrieval scores:
 -   based on the proportion of genres shared,
 
