@@ -16,7 +16,16 @@ When using average of word embeddings as sentence embeddings:
 -   Tf-Idf reweighting lead to better results than [Smooth Inverse Frequency](https://openreview.net/forum?id=SyK00v5xx) reweighting,
 -   GloVe word embeddings lead to better results than Word2Vec.
 
-![Influence of the removal of sentence components](img/plot.png)
+![Influence of the removal of sentence components (the same fictional universe)](img/plot.png)
+
+Similar plots with alternative retrieval scores:
+-   based on the proportion of genres shared,
+
+![Influence of the removal of sentence components (sharing genres)](img/plot_genres_small_range.png)
+
+-   based on the proportion of tags shared.
+
+![Influence of the removal of sentence components (sharing tags)](img/plot_tags_small_range.png)
 
 A table with scores for each major experiment is [available](steam_descriptions).
 For each game series, the score is the number of games from this series which are found among the top 10 most similar games (excluding the query). The higher the score, the better the retrieval.
